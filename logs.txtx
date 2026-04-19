@@ -1,0 +1,5 @@
+INFO: Server started
+INFO: DB connected
+ERROR: Database timeout
+WARNING: High memory usage
+ERROR: Failed to fetch user data
